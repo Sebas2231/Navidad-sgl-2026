@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SGL//Invitacion Navidad//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:almuerzo-navidad-2026@sgl
+DTSTAMP:20261201T190000Z
+DTSTART:20261212T170000Z
+SUMMARY:La magia de estar juntos - Almuerzo Navideño 2026
+LOCATION:El Mirador
+DESCRIPTION:Smart Global Logistic - La magia de estar juntos\nUbicacion: https://maps.app.goo.gl/9RZer9PLfqETnFej7
+URL:https://maps.app.goo.gl/9RZer9PLfqETnFej7
+END:VEVENT
+END:VCALENDAR
